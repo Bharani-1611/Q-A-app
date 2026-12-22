@@ -21,11 +21,10 @@ def ask_questions(question):
         "content":"you are an helpfull AI assistant,Give the clear and simple answers."},
         {"role":"user",
          "content":question
-         }
+        }
         ]
     )
      return response.output_text
-
 def main():
 
     print("\n==== OPENROUTER Q&A APP ====")
@@ -39,11 +38,11 @@ def main():
             print("enter valid question")
             continue
         try:
-        
             answer=ask_questions(question)
             print("\nAI:",answer)
         except Exception as e:
             print("\n ERROR",e)
+            
 
 if __name__ == "__main__":
     main()
