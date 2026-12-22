@@ -30,6 +30,15 @@ def ask_questions(question):
      print(response.output_text)
      print(f"input_tokens:{response.usage.input_tokens}")
      print(f"output_tokens:{response.usage.output_tokens}")
+
+     response=client.responses.create(
+         model="openrouter/free",
+         temperature=0.3,
+         instructions="you are the helpfull assistant.",
+         input="explain the concept of llm" 
+
+     )
+     print(response.output_text)
      
 def main():
 
