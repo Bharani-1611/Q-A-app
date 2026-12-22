@@ -18,12 +18,13 @@ def ask_questions(question):
      response=client.responses.create(
         model="openrouter/free",
         input= [{"role":"system",
+        
         "content":"you are an helpfull AI assistant,Give the clear and simple answers."},
         {"role":"user",
          "content":question
-        }
-        ]
-    )
+        }    
+    ]
+)
      return response.output_text
 def main():
 
@@ -37,7 +38,7 @@ def main():
         if not question:
             print("enter valid question")
             continue
-        try:
+        try: 
             answer=ask_questions(question)
             print("\nAI:",answer)
         except Exception as e:
