@@ -17,6 +17,8 @@ client= OpenAI(
 def ask_questions(question):
      response=client.responses.create(
         model="openrouter/free",
+        temperature=0.7,
+        max_output_tokens=500,
         input= [{"role":"system",
         
         "content":"you are an helpfull AI assistant,Give the clear and simple answers."},
@@ -25,7 +27,10 @@ def ask_questions(question):
         }    
     ]
 )
-     return response.output_text
+     print(response.output_text)
+     print(f"input_tokens:{response.usage.input_tokens}")
+     print(f"output_tokens:{response.usage.output_tokens}")
+     
 def main():
 
     print("\n==== OPENROUTER Q&A APP ====")
