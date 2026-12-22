@@ -35,7 +35,8 @@ def ask_questions(question):
          model="openrouter/free",
          temperature=0.3,
          instructions="you are the helpfull assistant.",
-         input="explain the concept of llm" 
+         input="explain llm using python concept" 
+
 
      )
      print(response.output_text)
@@ -61,3 +62,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
