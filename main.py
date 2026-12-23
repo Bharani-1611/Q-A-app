@@ -27,23 +27,12 @@ def ask_questions(question):
         }    
     ]
 )
-     print(response.output_text)
-     print(f"input_tokens:{response.usage.input_tokens}")
-     print(f"output_tokens:{response.usage.output_tokens}")
-
-     response=client.responses.create(
-         model="openrouter/free",
-         temperature=0.3,
-         instructions="you are the helpfull assistant.",
-         input="explain llm using python concept" 
-
-
-     )
-     print(response.output_text)
+     return response.output_text
+     
      
 def main():
 
-    print("\n==== OPENROUTER Q&A APP ====")
+    print("\n***OPENROUTER Q&A APP***")
     print("Type 'exit' to quit.")
     while True:
         question = input("You:").strip()
@@ -52,14 +41,14 @@ def main():
             break
         if not question:
             print("enter valid question")
-            continue
-        try: 
-            answer=ask_questions(question)
-            print("\nAI:",answer)
-        except Exception as e:
-            print("\n ERROR",e)
-            
+            continue        
+        
+        answer = ask_questions(question)
+        print("\nAI:", answer)
 
+        
 if __name__ == "__main__":
-    main()
+     main()
+
+
     
