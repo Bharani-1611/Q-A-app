@@ -1,6 +1,6 @@
-# OpenRouter Q&A Application
+# Q&A Application
 
-The OpenRouter Q&A Application is a Python-based application that allows users to ask questions and receive AI-generated answers using the OpenRouter API.
+The Q&A Application is a Python-based application that allows users to ask questions and receive AI-generated answers using the OpenRouter API.
 
 It uses the OpenAI Python SDK to communicate with OpenRouter and access AI models.
 
@@ -44,7 +44,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ### 2. Navigate to the project folder
 
 ```bash
-cd openrouter-qa-app
+cd qa-app
 ```
 
 ### 3. Create a virtual environment
@@ -98,22 +98,22 @@ python main.py
 ## Application Usage
 Example:
 ```text
-===== OPENROUTER Q&A APP =====
+***Q&A APP***
 Type 'exit' to quit.
 
 You: What is Python?
 
-AI: Python is a high-level programming language
-used for software development, automation and AI.
+AI: python is high level programming language used for software
+development and automation and AI.
 
 You: What is an API?
 
-AI: API stands for Application Programming Interface.
-It allows different applications to communicate.
+AI:API stands for application programming interface
+it allows different application to communicate.
 
 You: exit
 
-Thank you for using Q&A app!
+Thank you for using Q&A app
 ```
 ## How It Works
 1. The application loads the API key from the `.env` file.

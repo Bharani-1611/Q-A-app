@@ -18,13 +18,12 @@ def ask_questions(question):
      response=client.responses.create(
         model="openrouter/free",
         temperature=0.7,
-        max_output_tokens=500,
-        input= [{"role":"system",
-        
+        max_output_tokens=1000,
+        input= [
+        {"role":"system",
         "content":"you are an helpfull AI assistant,Give the clear and simple answers."},
         {"role":"user",
-         "content":question
-        }    
+         "content":question}    
     ]
 )
      return response.output_text
@@ -32,7 +31,7 @@ def ask_questions(question):
      
 def main():
 
-    print("\n***OPENROUTER Q&A APP***")
+    print("\n***Q&A APP***")
     print("Type 'exit' to quit.")
     while True:
         question = input("You:").strip()
